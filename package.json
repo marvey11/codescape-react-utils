@@ -1,6 +1,6 @@
 {
   "name": "@marvey11/codescape-react-utils",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared utilities library for React applications in the Codescape namespace",
   "repository": {
     "type": "git",
